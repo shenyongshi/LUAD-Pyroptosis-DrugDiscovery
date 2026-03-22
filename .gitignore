@@ -1,0 +1,35 @@
+# Large data files
+*.rds
+*.RData
+*.h5
+*.h5ad
+*.loom
+
+# Results and outputs
+results/
+*.pdf
+*.png
+*.jpg
+*.svg
+
+# Office documents (manuscript Word files are large binaries)
+*.docx
+*.xlsx
+
+# Raw data CSVs (can be re-downloaded from TCGA/GEO)
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+
+# R temporary files
+.Rhistory
+.RData
+.Ruserdata
+
+# macOS
+.DS_Store
